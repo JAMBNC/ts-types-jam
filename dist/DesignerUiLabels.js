@@ -409,6 +409,31 @@ const _DesignerUiLabels = z
         .string()
         .describe("The message when a pixel image is chosen for a process that needs vector artwork, can use the $process variable")
         .default("This image is made of pixels, so it can't print in $process. Upload a vector version: an AI, EPS or SVG file, or a PDF made of shapes."),
+    /**The QR code tool's link input placeholder text*/
+    "workspace.toolBar.tab.qrCode.link.placeholder": z
+        .string()
+        .describe("The QR code tool's link input placeholder text")
+        .default("https://www.example.com"),
+    /**The message when the link is too long for a QR code*/
+    "workspace.toolBar.tab.qrCode.error.tooLong.label": z
+        .string()
+        .describe("The message when the link is too long for a QR code")
+        .default("That link is too long for a QR code. Try a shorter one."),
+    /**The message when the link has a character a QR code can't hold, such as part of an emoji*/
+    "workspace.toolBar.tab.qrCode.error.badText.label": z
+        .string()
+        .describe("The message when the link has a character a QR code can't hold, such as part of an emoji")
+        .default("That link has a character a QR code can't hold. Check for part of an emoji left over from pasting."),
+    /**The message when a QR code can't be made from the link for any other reason*/
+    "workspace.toolBar.tab.qrCode.error.invalid.label": z
+        .string()
+        .describe("The message when a QR code can't be made from the link for any other reason")
+        .default("A QR code couldn't be made from that link."),
+    /**The message when the QR code generator can't be loaded*/
+    "workspace.toolBar.tab.qrCode.error.unavailable.label": z
+        .string()
+        .describe("The message when the QR code generator can't be loaded")
+        .default("The QR code tool couldn't load. Check your connection and try again."),
     /**The label used for the front page selection option*/
     "workspace.canvasSpace.widgets.floatingPageSelector.front.label": z
         .string()

@@ -83,6 +83,11 @@ declare const _DesignerUiLabels: z.ZodPrefault<z.ZodObject<{
     "workspace.toolBar.tab.image.upload.notVector.label": z.ZodDefault<z.ZodString>;
     "workspace.toolBar.tab.image.rendition.error.label": z.ZodDefault<z.ZodString>;
     "workspace.toolBar.tab.image.rendition.error.notVector.label": z.ZodDefault<z.ZodString>;
+    "workspace.toolBar.tab.qrCode.link.placeholder": z.ZodDefault<z.ZodString>;
+    "workspace.toolBar.tab.qrCode.error.tooLong.label": z.ZodDefault<z.ZodString>;
+    "workspace.toolBar.tab.qrCode.error.badText.label": z.ZodDefault<z.ZodString>;
+    "workspace.toolBar.tab.qrCode.error.invalid.label": z.ZodDefault<z.ZodString>;
+    "workspace.toolBar.tab.qrCode.error.unavailable.label": z.ZodDefault<z.ZodString>;
     "workspace.canvasSpace.widgets.floatingPageSelector.front.label": z.ZodDefault<z.ZodString>;
     "workspace.canvasSpace.widgets.floatingPageSelector.back.label": z.ZodDefault<z.ZodString>;
     "workspace.canvasSpace.widgets.floatingPageSelector.outside.label": z.ZodDefault<z.ZodString>;
