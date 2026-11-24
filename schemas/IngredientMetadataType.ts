@@ -7,6 +7,7 @@ const _IngredientMetadataType = z
     "returnAddress",
     "image",
     "barcode",
+    "svg",
     "text",
     "variableData",
   ])

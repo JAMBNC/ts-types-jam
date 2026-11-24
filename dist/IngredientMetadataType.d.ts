@@ -3,6 +3,7 @@ declare const _IngredientMetadataType: z.ZodEnum<{
     text: "text";
     image: "image";
     returnAddress: "returnAddress";
+    svg: "svg";
     sRecipientAddress: "sRecipientAddress";
     recipientAddress: "recipientAddress";
     barcode: "barcode";
