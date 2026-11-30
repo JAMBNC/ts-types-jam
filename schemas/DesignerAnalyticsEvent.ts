@@ -4,6 +4,7 @@ import { DesignerAddImageTrackingEvent } from "./DesignerAddImageTrackingEvent.j
 import { DesignerAddMailingAddressTrackingEvent } from "./DesignerAddMailingAddressTrackingEvent.js";
 import { DesignerAddQrCodeTrackingEvent } from "./DesignerAddQrCodeTrackingEvent.js";
 import { DesignerAddReturnAddressTrackingEvent } from "./DesignerAddReturnAddressTrackingEvent.js";
+import { DesignerAddSvgTrackingEvent } from "./DesignerAddSvgTrackingEvent.js";
 import { DesignerAddTextTrackingEvent } from "./DesignerAddTextTrackingEvent.js";
 import { DesignerAddToCartTrackingEvent } from "./DesignerAddToCartTrackingEvent.js";
 import { DesignerChangeColorTrackingEvent } from "./DesignerChangeColorTrackingEvent.js";
@@ -44,6 +45,7 @@ const _DesignerAnalyticsEvent = z
       DesignerAddMailingAddressTrackingEvent,
       DesignerAddReturnAddressTrackingEvent,
       DesignerAddQrCodeTrackingEvent,
+      DesignerAddSvgTrackingEvent,
       DesignerAddCoatingTrackingEvent,
       DesignerRemoveCoatingTrackingEvent,
       DesignerRemoveItemTrackingEvent,

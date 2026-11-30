@@ -652,6 +652,7 @@ declare const _DesignerUiLabels: z.ZodPrefault<z.ZodObject<{
     "error.VendorDoesNotSupportAdders": z.ZodDefault<z.ZodString>;
     "error.WhiteInkAndOtherProcessNotAllowed": z.ZodDefault<z.ZodString>;
     "error.ProcessNotOffered": z.ZodDefault<z.ZodString>;
+    "error.SvgColorsNotAllowedForProcess": z.ZodDefault<z.ZodString>;
     "error.ProcessCombinationNotAllowed": z.ZodDefault<z.ZodString>;
     "error.PrintSideNotOffered": z.ZodDefault<z.ZodString>;
     "error.ProcessRequired": z.ZodDefault<z.ZodString>;

@@ -3254,6 +3254,11 @@ const _DesignerUiLabels = z
         .string()
         .describe('Error message when part of the design uses a print process the product does not offer for that kind of element. $items names each process with its element kind from the process.* and process.option.* labels, e.g. "ink images and ink text".')
         .default("This product can't print $items. Switch those parts of your design to another print method, or remove them."),
+    /**Error message when a shape or other SVG art uses two different colours in a print process that allows one (anything but ink). $processes names the processes from the process.* labels, e.g. "foil".*/
+    "error.SvgColorsNotAllowedForProcess": z
+        .string()
+        .describe('Error message when a shape or other SVG art uses two different colours in a print process that allows one (anything but ink). $processes names the processes from the process.* labels, e.g. "foil".')
+        .default("Shapes printed in $processes can only be one colour. Use the same colour for the fill and the outline."),
     /**Error message when the design combines print processes the product's process restrictions keep apart. $processes names the combined processes from the process.* labels, e.g. "ink and foil".*/
     "error.ProcessCombinationNotAllowed": z
         .string()
