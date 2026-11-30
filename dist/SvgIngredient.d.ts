@@ -22,7 +22,7 @@ declare const _SvgIngredient: z.ZodObject<{
 type _SvgIngredientSchema = typeof _SvgIngredient;
 export interface SvgIngredientSchema extends _SvgIngredientSchema {
 }
-/**An ingredient that renders an inline SVG document carried in the ingredient itself. The SVG states no colour: it is painted in the single colour given by metadata.colors. What the SVG was generated from (for a barcode: format and encoded data) is recorded in metadata.barcode.*/
+/**An ingredient that renders an inline SVG document carried in the ingredient itself. The SVG states no colour: it is painted in up to two colours from metadata.colors, one for every fill and one for every stroke. Two different colours are only allowed for the offset and digital processes; under any other process the fill and stroke share one colour. metadata.paint is required: metadata.paint.fillIndex and metadata.paint.strokeIndex are indexes into metadata.colors, and a missing index means that part is not painted. Stroke width, joins, caps and miter limit come from the SVG. What a generated SVG was made from (for a barcode: format and encoded data) is recorded in metadata.barcode.*/
 export declare const SvgIngredient: SvgIngredientSchema;
 export type SvgIngredient = z.infer<typeof SvgIngredient>;
 export {};
