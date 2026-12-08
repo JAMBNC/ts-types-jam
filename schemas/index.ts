@@ -106,6 +106,8 @@ export * from './OptionUse.js';
 export * from './PositionType.js';
 export * from './PrintMethodAdderCode.js';
 export * from './ProcessConfigurationFeatureValue.js';
+export * from './VendorRules.js';
+export * from './FoilStampRules.js';
 export * from './ProcessRestriction.js';
 export * from './ProofAdderCode.js';
 export * from './ReturnAddressAdderCode.js';

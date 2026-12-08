@@ -5,6 +5,7 @@ import { ContentPlacement } from "./ContentPlacement.js";
 import { DesignerConfigFeatureValue } from "./DesignerConfigFeatureValue.js";
 import { DesignerToolId } from "./DesignerToolId.js";
 import { ProcessRestriction } from "./ProcessRestriction.js";
+import { VendorRules } from "./VendorRules.js";
 
 const _DesignerConfig = z
   .object({
@@ -195,6 +196,13 @@ const _DesignerConfig = z
       )
       .optional(),
     vendors: z.record(z.string(), z.array(AdderCodeEnum)),
+    /**How each vendor counts and charges what it prints, keyed by the same vendor codes as vendors. A vendor with no entry is priced by the default rules.*/
+    vendorRules: z
+      .record(z.string(), VendorRules)
+      .describe(
+        "How each vendor counts and charges what it prints, keyed by the same vendor codes as vendors. A vendor with no entry is priced by the default rules.",
+      )
+      .optional(),
     assets: Assets.optional(),
   })
   .passthrough();

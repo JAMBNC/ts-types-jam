@@ -88,6 +88,7 @@ declare const _DesignerConfig: z.ZodObject<{
     productCategory: z.ZodString;
     toolDenylist: z.ZodOptional<z.ZodArray<import("./DesignerToolId.js").DesignerToolIdSchema>>;
     vendors: z.ZodRecord<z.ZodString, z.ZodArray<import("./AdderCodeEnum.js").AdderCodeEnumSchema>>;
+    vendorRules: z.ZodOptional<z.ZodRecord<z.ZodString, import("./VendorRules.js").VendorRulesSchema>>;
     assets: z.ZodOptional<import("./Assets.js").AssetsSchema>;
 }, z.core.$loose>;
 type _DesignerConfigSchema = typeof _DesignerConfig;
