@@ -18,6 +18,13 @@ const _BaseIngredient = z
     viewLayer: ViewLayer.optional(),
     /**Rotation angle in degrees.*/
     rotation: z.number().describe("Rotation angle in degrees."),
+    /**Mirrors the ingredient about the centre of its rect, before rotation turns it: horizontal swaps left and right, vertical swaps top and bottom. Absent means not mirrored. Both at once is a rotation of 180.*/
+    flip: z
+      .enum(["horizontal", "vertical"])
+      .describe(
+        "Mirrors the ingredient about the centre of its rect, before rotation turns it: horizontal swaps left and right, vertical swaps top and bottom. Absent means not mirrored. Both at once is a rotation of 180.",
+      )
+      .optional(),
     editable: z.boolean().optional(),
     restrictions: IngredientRestrictions.optional(),
     dropshadow: z.boolean().optional(),

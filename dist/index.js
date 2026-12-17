@@ -187,6 +187,7 @@ export * from './DesignerMediaGalleryResponse.js';
 export * from './DesignerMediaUploadRequest.js';
 export * from './DesignerMediaRenditionBaseRequestData.js';
 export * from './DesignerMediaSpotRecipe.js';
+export * from './DesignerMediaPlateRecolor.js';
 export * from './DesignerImageWhiteBackground.js';
 export * from './DesignerImageInkMapping.js';
 export * from './DesignerImageColorCluster.js';

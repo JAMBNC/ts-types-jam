@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { DesignerMediaPlateRecolor } from "./DesignerMediaPlateRecolor.js";
 import { DesignerMediaSpotRecipe } from "./DesignerMediaSpotRecipe.js";
 import { Process } from "./Process.js";
 const _DesignerMediaRenditionBaseRequestData = z
@@ -11,6 +12,12 @@ const _DesignerMediaRenditionBaseRequestData = z
     keepBackground: z
         .boolean()
         .describe("Keep the white background fusion would otherwise remove from a raster: the white touching the image border. Absent means it is removed from the display copy and the print file.")
+        .optional(),
+    /**Print an uploaded PDF's spot plates in these palette inks. The server renames each plate to its ink's name and gives it the ink's colour, then returns the recoloured PDF as the print file and a preview drawn from it. Plates the list doesn't name are left alone.*/
+    recolor: z
+        .array(DesignerMediaPlateRecolor)
+        .min(1)
+        .describe("Print an uploaded PDF's spot plates in these palette inks. The server renames each plate to its ink's name and gives it the ink's colour, then returns the recoloured PDF as the print file and a preview drawn from it. Plates the list doesn't name are left alone.")
         .optional(),
 })
     .strict()

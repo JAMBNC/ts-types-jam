@@ -5,6 +5,10 @@ declare const _ImageIngredient: z.ZodObject<{
     slot: z.ZodOptional<import("./Slot.js").SlotSchema>;
     viewLayer: z.ZodOptional<import("./ViewLayer.js").ViewLayerSchema>;
     rotation: z.ZodNumber;
+    flip: z.ZodOptional<z.ZodEnum<{
+        horizontal: "horizontal";
+        vertical: "vertical";
+    }>>;
     editable: z.ZodOptional<z.ZodBoolean>;
     restrictions: z.ZodOptional<import("./IngredientRestrictions.js").IngredientRestrictionsSchema>;
     dropshadow: z.ZodOptional<z.ZodBoolean>;

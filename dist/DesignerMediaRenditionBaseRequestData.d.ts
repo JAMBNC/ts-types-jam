@@ -3,6 +3,7 @@ declare const _DesignerMediaRenditionBaseRequestData: z.ZodObject<{
     process: import("./Process.js").ProcessSchema;
     spot: z.ZodOptional<import("./DesignerMediaSpotRecipe.js").DesignerMediaSpotRecipeSchema>;
     keepBackground: z.ZodOptional<z.ZodBoolean>;
+    recolor: z.ZodOptional<z.ZodArray<import("./DesignerMediaPlateRecolor.js").DesignerMediaPlateRecolorSchema>>;
 }, z.core.$strict>;
 type _DesignerMediaRenditionBaseRequestDataSchema = typeof _DesignerMediaRenditionBaseRequestData;
 export interface DesignerMediaRenditionBaseRequestDataSchema extends _DesignerMediaRenditionBaseRequestDataSchema {

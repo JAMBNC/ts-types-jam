@@ -20,11 +20,13 @@ const _DesignerImageReductionConfig = z
       .url()
       .describe("The url for performing the image reduction itself")
       .optional(),
-    /**The url for performing the image recolor operations*/
+    /**Unused: the designer recolors through the rendition request (recolor) since 2026-12, and the server no longer sends this. Kept so older payloads still parse.*/
     recolorEndpointUrl: z
       .string()
       .url()
-      .describe("The url for performing the image recolor operations")
+      .describe(
+        "Unused: the designer recolors through the rendition request (recolor) since 2026-12, and the server no longer sends this. Kept so older payloads still parse.",
+      )
       .optional(),
   })
   .passthrough()
