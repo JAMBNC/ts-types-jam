@@ -3249,11 +3249,16 @@ const _DesignerUiLabels = z
         .string()
         .describe("Error message when white ink is combined with other print processes.")
         .default("White ink cannot be combined with other print processes."),
-    /**Error message when part of the design uses a print process the product does not offer for that kind of element. $items names each process with its element kind from the process.* and process.option.* labels, e.g. "ink images and ink text".*/
+    /**Error message when part of the design uses a print process the product does not offer for that kind of element. $items names each process with its element kind from the process.* and process.option.* labels, e.g. "ink images and ink text". $guidance is the next step: what the product does print for that kind of element and to switch to it or remove the element, or just to remove it when nothing else prints it.*/
     "error.ProcessNotOffered": z
         .string()
-        .describe('Error message when part of the design uses a print process the product does not offer for that kind of element. $items names each process with its element kind from the process.* and process.option.* labels, e.g. "ink images and ink text".')
-        .default("This product can't print $items. Switch those parts of your design to another print method, or remove them."),
+        .describe('Error message when part of the design uses a print process the product does not offer for that kind of element. $items names each process with its element kind from the process.* and process.option.* labels, e.g. "ink images and ink text". $guidance is the next step: what the product does print for that kind of element and to switch to it or remove the element, or just to remove it when nothing else prints it.')
+        .default("This product can't print $items. $guidance"),
+    /**Error message when the design has full color artwork on a product that prints spot ink colors only. $limit is how many ink colors the product prints, e.g. "up to 2 ink colors". $items names the kind of element from the process.option.* labels, e.g. "images". $artwork is what to upload instead, e.g. "1 or 2 solid colors".*/
+    "error.FullColorNotOffered": z
+        .string()
+        .describe('Error message when the design has full color artwork on a product that prints spot ink colors only. $limit is how many ink colors the product prints, e.g. "up to 2 ink colors". $items names the kind of element from the process.option.* labels, e.g. "images". $artwork is what to upload instead, e.g. "1 or 2 solid colors".')
+        .default("This product prints $limit, and your design has full color $items. Use artwork with $artwork, or remove them."),
     /**Error message when a shape or other SVG art uses two different colours in a print process that allows one (anything but ink). $processes names the processes from the process.* labels, e.g. "foil".*/
     "error.SvgColorsNotAllowedForProcess": z
         .string()
